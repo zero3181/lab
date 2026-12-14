@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "pungcha-dolligi",
+    "name": "풍차돌리기",
     "slug": "pungcha-dolligi",
+    "scheme": "pungcha-dolligi",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,6 +21,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
     }
   }
 }
